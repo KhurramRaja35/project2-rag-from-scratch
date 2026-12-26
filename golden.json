@@ -1,0 +1,22 @@
+[
+  {"question": "What is the pass mark for the course?", "expected_source": "IEC_Agentic_AI_Developer_Course_Outline_New.pdf", "expected_phrase": "pass mark is 60%"},
+    {"question": "What BLEU score does the Transformer reach on the English-to-German translation task?", "expected_source": "public_doc.pdf", "expected_phrase": "28.4 BLEU"},
+  {"question": "How many weekly assignments count towards the grade?", "expected_source": "IEC_Agentic_AI_Developer_Course_Outline_New.pdf", "expected_phrase": "best 12 of 14 count"},
+  {"question": "What is needed to earn a distinction?", "expected_source": "IEC_Agentic_AI_Developer_Course_Outline_New.pdf", "expected_phrase": "85% overall, with Track B stretch goals"},
+  {"question": "How much is the capstone project worth in the final grade?", "expected_source": "IEC_Agentic_AI_Developer_Course_Outline_New.pdf", "expected_phrase": "Capstone, Project 5 20%"},
+    {"question": "How long did the Transformer train for the English-to-French result?", "expected_source": "public_doc.pdf", "expected_phrase": "3.5 days on eight GPUs"},
+  {"question": "Which temperature setting gives repeatable answers?", "expected_source": "w1_s1_how_llms_work.pdf", "expected_phrase": "Focused, repeatable"},
+  {"question": "What does an AI agent consist of?", "expected_source": "w1_s1_how_llms_work.pdf", "expected_phrase": "agent = model + tools + loop + goal"},
+  {"question": "Roughly how many characters of English make up one token?", "expected_source": "w1_s1_how_llms_work.pdf", "expected_phrase": "characters of English per token"},
+  {"question": "How do I install uv on macOS or Linux?", "expected_source": "w1_s2_dev_setup_lab.pdf", "expected_phrase": "astral.sh/uv/install.sh"},
+  {"question": "What should I do if I committed an API key to Git by mistake?", "expected_source": "w1_s2_dev_setup_lab.pdf", "expected_phrase": "revoke it and make a new one"},
+  {"question": "What does a 429 error mean?", "expected_source": "w1_s2_dev_setup_lab.pdf", "expected_phrase": "Free tier limit hit"},
+  {"question": "What happens if an API key appears anywhere in my Git history in Assignment 1?", "expected_source": "Assignment_01_Two_Provider_Cost_Tracker.pdf", "expected_phrase": "key anywhere in your Git history"},
+  {"question": "How many attempts does the retry loop in Assignment 2 allow?", "expected_source": "Assignment_02_Messy_Text_to_JSON.pdf", "expected_phrase": "At most 3 attempts"},
+  {"question": "What is the length limit for the X post in Assignment 3?", "expected_source": "Assignment_03_One_Idea_Three_Posts.pdf", "expected_phrase": "under 280 characters"},
+  {"question": "Can anything be scheduled before approval in Project 1?", "expected_source": "Project_01_AI_Social_Media_Agent.pdf", "expected_phrase": "Nothing is scheduled before that"},
+  {"question": "What is cosine similarity?", "expected_source": "w5_s1_embeddings.pdf", "expected_phrase": "the angle between two vectors"},
+  {"question": "What chunk size and overlap should I start with?", "expected_source": "w5_s1_embeddings.pdf", "expected_phrase": "800 characters with 150 overlap"},
+  {"question": "What are the two halves of a RAG pipeline?", "expected_source": "w5_s2_rag_no_framework.pdf", "expected_phrase": "build the index, then answer"},
+  {"question": "What happens if the overlap is bigger than the chunk size?", "expected_source": "w5_s2_rag_no_framework.pdf", "expected_phrase": "Loop never ends"}
+]
